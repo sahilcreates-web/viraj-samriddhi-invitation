@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21152b">
+<title>Kuan Pujan of Viraaj Singh & Birthday of Samriddhi Singh | Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#21172a;--plum:#26172d;--plum2:#493148;--gold:#d7b56d;--gold2:#f1dca6;--cream:#fbf6ed;--rose:#ead9d2;--muted:#766b75;--white:#fffdf9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+button,a{font:inherit}.serif{font-family:"Cormorant Garamond",serif}.script{font-family:"Great Vibes",cursive}
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:1000;box-shadow:0 0 12px #d7b56d88}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:100;overflow:hidden}
+.hero{min-height:100svh;background:radial-gradient(ellipse at 50% 20%,#52364e 0,#2a1b31 48%,#17101f 100%);color:var(--cream);position:relative;display:grid;place-items:center;padding:70px 18px 55px;overflow:hidden;text-align:center;isolation:isolate}
+.hero:before,.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #d7b56d40;border-radius:50%;pointer-events:none;z-index:-1}
+.hero:before{top:-230px;left:-160px;box-shadow:0 0 0 18px #d7b56d0b,0 0 0 38px #d7b56d08}
+.hero:after{bottom:-260px;right:-140px;box-shadow:0 0 0 18px #d7b56d0b,0 0 0 38px #d7b56d08}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 15% 70%,#c99c6c16,transparent 25%),radial-gradient(circle at 85% 25%,#d9b66b18,transparent 24%);pointer-events:none;z-index:-1}
+.hero-inner{width:min(760px,100%);position:relative;z-index:2;animation:heroRise 1.2s both}
+.ornament{color:var(--gold);font-size:25px;letter-spacing:13px;margin-bottom:20px;animation:softPulse 3s ease-in-out infinite}
+.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.hero h1{font:500 clamp(48px,9vw,88px)/.91 "Cormorant Garamond",serif;margin:22px 0 14px}
+.hero h1 em{display:block;color:var(--gold2);font-weight:400}
+.hero-sub{max-width:550px;margin:22px auto;color:#e8dfe5;font-size:14px;line-height:1.9}
+.gold-line{height:1px;width:105px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto}
+.reveal-btn,.music-btn{border:1px solid var(--gold);background:linear-gradient(135deg,#e7cb8b,#b88b48);color:#26172d;padding:15px 28px;border-radius:3px;letter-spacing:1.5px;text-transform:uppercase;font-size:10px;font-weight:700;cursor:pointer;box-shadow:0 10px 35px #0004;transition:.3s}
+.reveal-btn:hover,.music-btn:hover{transform:translateY(-4px);box-shadow:0 16px 38px #0006}
+.hint{font-size:10px;color:#c9bac8;letter-spacing:1px;margin-top:14px}
+#dateReveal{display:none;margin:28px auto 0;max-width:520px;padding:23px 20px;border:1px solid #d7b56d70;background:#ffffff0b;backdrop-filter:blur(8px);animation:pop .8s both}
+.date-value{font:600 clamp(29px,6vw,45px) "Cormorant Garamond",serif;color:#fff;margin:0}
+.music-btn{display:none;margin:17px auto 0;padding:12px 22px}
+.light-string{position:absolute;top:0;bottom:0;width:60px;z-index:1;pointer-events:none}
+.light-string.left{left:3.5%}.light-string.right{right:3.5%}
+.light-string:before{content:"";position:absolute;top:0;left:50%;height:190px;width:1px;background:linear-gradient(#d7b56d00,#d7b56d,#d7b56d00)}
+.bulb{position:absolute;top:var(--top);left:50%;width:11px;height:11px;border-radius:50%;background:#fff2c3;box-shadow:0 0 7px 3px #f1dca6aa,0 0 22px 8px #f1dca655;animation:twinkle var(--speed) ease-in-out infinite alternate;animation-delay:var(--delay)}
+.bulb:before{content:"";position:absolute;width:1px;height:19px;background:#d7b56d88;left:5px;bottom:10px}
+.light-string.right .bulb{left:50%}
+@keyframes twinkle{from{opacity:.45;filter:brightness(.8)}to{opacity:1;filter:brightness(1.5)}}
+@keyframes heroRise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.92)}100%{opacity:1;transform:scale(1)}}
+@keyframes softPulse{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes iconFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+section{padding:86px 20px;position:relative}.section-inner{width:min(1050px,100%);margin:auto}
+.section-kicker{text-align:center;text-transform:uppercase;letter-spacing:3px;color:#a17a42;font-size:10px;font-weight:700}
+.section-title{text-align:center;font:500 clamp(39px,6vw,58px)/1 "Cormorant Garamond",serif;margin:12px 0 15px;color:var(--plum)}
+.section-intro{text-align:center;max-width:680px;margin:0 auto 42px;color:var(--muted);font-size:13px;line-height:1.9}
+.intro-section{background:linear-gradient(180deg,#fbf6ed,#f6eee5)}
+.intro-copy{font:400 22px/1.55 "Cormorant Garamond",serif;text-align:center;max-width:800px;margin:0 auto 38px;color:#4b3b4b}
+.intro-copy strong{color:#9a7138;font-weight:600}
+/* Combined portrait feature: both photographs share one continuous frame */
+.duo-frame{max-width:850px;margin:38px auto 0;padding:13px;background:linear-gradient(135deg,#fffdf9,#f1e3cc);border:1px solid #d7b56d;box-shadow:0 20px 55px #30203918;position:relative}
+.duo-frame:before{content:"";position:absolute;inset:7px;border:1px solid #d7b56d70;pointer-events:none;z-index:2}
+.duo-photos{display:grid;grid-template-columns:1fr 1fr;gap:3px;position:relative;overflow:hidden}
+.duo-photo{height:390px;overflow:hidden;background:linear-gradient(135deg,#e9d9ce,#d7c4b7);position:relative}
+.duo-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.duo-photo:hover img{transform:scale(1.045)}
+.duo-photo:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#1c1226a8)}
+.duo-caption{position:absolute;z-index:3;bottom:22px;left:12px;right:12px;text-align:center;color:white;text-shadow:0 2px 10px #0008}
+.duo-caption small{display:block;text-transform:uppercase;letter-spacing:2px;font-size:9px;color:#f1dca6;font-weight:700}
+.duo-caption strong{display:block;font:600 clamp(26px,4vw,38px) "Cormorant Garamond",serif;margin-top:4px}
+.duo-divider{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#2b1b31;border:1px solid var(--gold);color:var(--gold2);font-size:22px;box-shadow:0 5px 20px #0004}
+.duo-note{text-align:center;padding:17px 10px 8px;color:#806b70;font:italic 18px "Cormorant Garamond",serif}
+.events{background:linear-gradient(180deg,#f2e9df,#fbf6ed)}
+.event-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.event-card{padding:34px 25px;background:var(--plum);color:#fff8ee;text-align:center;position:relative;overflow:hidden;min-height:235px;border:1px solid #d7b56d50;box-shadow:0 14px 35px #30203912;transition:transform .4s,box-shadow .4s}
+.event-card:hover{transform:translateY(-7px);box-shadow:0 22px 42px #30203924}.event-card:nth-child(2){background:#493148}
+.event-card:after{content:"✦";position:absolute;right:15px;top:7px;color:#d7b56d55;font-size:54px}
+.event-icon{font-size:29px;display:inline-block;animation:iconFloat 3s ease-in-out infinite}
+.event-card h3{font:500 34px "Cormorant Garamond",serif;color:var(--gold2);margin:12px 0 6px}
+.event-card p{font-size:12px;line-height:1.8;color:#e8dfe5;margin:0}
+/* Countdown panel */
+.countdown-section{background:radial-gradient(circle at 50% 0,#493148,#26172d 70%);color:#fff8ee;text-align:center;overflow:hidden}
+.countdown-section .section-title{color:var(--gold2)}.countdown-section .section-kicker{color:#e0c58d}
+.countdown-section .section-intro{color:#e8dfe5;margin-bottom:28px}
+.countdown-box{max-width:760px;margin:auto;padding:28px 20px;border:1px solid #d7b56d88;background:#ffffff0a;box-shadow:0 15px 45px #0002}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.time-unit{padding:15px 8px;border:1px solid #d7b56d55;background:#ffffff09}
+.time-unit strong{display:block;font:600 clamp(32px,6vw,48px) "Cormorant Garamond",serif;color:#fff}
+.time-unit span{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold2)}
+.countdown-message{margin:20px 0 0;color:#e8dfe5;font:italic 18px "Cormorant Garamond",serif}
+.timeline-section{background:linear-gradient(180deg,#fffdf9,#f4eadd)}
+.timeline{max-width:760px;margin:35px auto 0;position:relative;padding:10px 0}
+.timeline:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#c49a5b,#c49a5b,transparent);transform:translateX(-50%)}
+.timeline-item{width:50%;padding:0 38px 34px;position:relative}
+.timeline-item:nth-child(odd){margin-right:auto;text-align:right}
+.timeline-item:nth-child(even){margin-left:50%;text-align:left}
+.timeline-item:after{content:"";position:absolute;top:7px;width:13px;height:13px;border-radius:50%;background:#d7b56d;border:3px solid #fffdf9;box-shadow:0 0 0 1px #bd9658}
+.timeline-item:nth-child(odd):after{right:-7px}.timeline-item:nth-child(even):after{left:-7px}
+.timeline-time{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#a17a42;font-weight:700}
+.timeline-item h3{font:600 27px "Cormorant Garamond",serif;color:var(--plum);margin:6px 0}
+.timeline-item p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+.details{background:#fffdf9}
+.detail-panel{max-width:760px;margin:auto;border:1px solid #e7d8c0;padding:35px 22px;text-align:center;position:relative;background:linear-gradient(145deg,#fffdf9,#fbf5eb);box-shadow:0 18px 45px #3020390b}
+.detail-panel:before{content:"";position:absolute;inset:7px;border:1px solid #eadcc5;pointer-events:none}
+.detail-row{padding:14px;position:relative}.detail-row small{display:block;color:#a17a42;text-transform:uppercase;letter-spacing:2px;font-size:9px;font-weight:700}
+.detail-row strong{display:block;font:500 26px "Cormorant Garamond",serif;color:var(--plum);margin-top:5px}
+.detail-row span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.detail-divider{width:60px;height:1px;background:var(--gold);margin:4px auto}
+.action-link{display:inline-block;margin:12px 5px 0;padding:11px 17px;border:1px solid var(--gold);color:#8a6837;text-decoration:none;font-size:10px;letter-spacing:1px;text-transform:uppercase;transition:.3s}
+.action-link:hover{background:var(--plum);color:var(--gold2);transform:translateY(-2px)}
+.gallery{background:#f3ebe2}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery-item{height:190px;background:#e5d7cd;overflow:hidden;position:relative;border:1px solid #d7c6b4}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s,filter .7s}
+.gallery-item:hover img{transform:scale(1.09);filter:saturate(1.08)}
+.contact-section{background:linear-gradient(180deg,#fffdf9 0%,#f8f1e8 100%);color:var(--ink);overflow:hidden}
+.contact-section:before,.contact-section:after{content:"✧";position:absolute;color:#d7b56d30;font-size:150px;pointer-events:none}
+.contact-section:before{top:-48px;left:4%}.contact-section:after{bottom:-75px;right:5%}
+.contact-panel{position:relative;z-index:1;max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.contact-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;min-height:190px;padding:26px 16px;text-align:center;text-decoration:none;color:var(--plum);border:1px solid #e8d9c3;border-radius:4px;background:#fff;box-shadow:0 12px 32px #3020390b;transition:.35s;position:relative;overflow:hidden}
+.contact-card:before{content:"";position:absolute;inset:7px;border:1px solid #d7b56d45;pointer-events:none}
+.contact-card:hover{transform:translateY(-7px);border-color:#d7b56d;box-shadow:0 20px 42px #30203918}
+.contact-icon{width:48px;height:48px;border:1px solid #d7b56d;border-radius:50%;display:grid;place-items:center;color:#9a7138;background:#fbf6ed;font-size:20px}
+.contact-label{font-size:9px;text-transform:uppercase;letter-spacing:2px;color:#a17a42;font-weight:700}
+.contact-number{font:600 clamp(21px,2.5vw,26px) "Cormorant Garamond",serif;color:var(--plum)}
+.contact-call{display:inline-block;margin-top:2px;padding:8px 15px;border:1px solid #d7b56d;color:#8a6837;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.contact-help{font-size:11px;color:var(--muted);margin-top:25px;text-align:center;position:relative;z-index:1}
+.closing{background:var(--plum);color:#fff8ee;text-align:center;padding:75px 20px}
+.closing .section-title{color:var(--gold2)}.closing p{font:400 22px "Cormorant Garamond",serif;color:#e9dfe6}.closing .script{font-size:42px;color:var(--gold2);margin-top:20px}
+.footer{background:#17101f;color:#b7a9b5;text-align:center;padding:22px;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.from-left{transform:translateX(-45px)}.reveal.from-right{transform:translateX(45px)}.reveal.zoom-in{transform:scale(.92)}
+.reveal.visible{opacity:1;transform:translate(0) scale(1)}
+.reveal-delay-1{transition-delay:.12s}.reveal-delay-2{transition-delay:.24s}.reveal-delay-3{transition-delay:.36s}
+.confetti-piece{position:absolute;top:-15px;width:7px;height:12px;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+/* Opening envelope overlay */
+.envelope-screen{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at center,#50364e 0,#2a1b31 58%,#17101f 100%);transition:opacity .9s ease,visibility .9s ease}
+.envelope-screen.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+.envelope-wrap{width:min(420px,90vw);text-align:center;color:#fff8ee}
+.envelope-kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);margin-bottom:20px}
+.envelope{height:245px;position:relative;perspective:1000px;filter:drop-shadow(0 22px 28px #0006);cursor:pointer}
+.envelope-back{position:absolute;inset:0;background:linear-gradient(145deg,#e8d5b3,#b58b56);border:1px solid #f4dfb0}
+.envelope-letter{position:absolute;left:8%;right:8%;bottom:12px;height:85%;background:#fffaf0;color:var(--plum);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:20px;transition:transform 1s cubic-bezier(.2,.75,.2,1);z-index:2}
+.envelope-letter .script{font-size:36px;color:#9a7138}
+.envelope-letter small{font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-top:7px}
+.envelope-front{position:absolute;inset:0;background:linear-gradient(145deg,#d2ad72,#9e7043);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3}
+.envelope-flap{position:absolute;inset:0;background:linear-gradient(145deg,#f0d9a7,#c49a5e);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .85s ease;z-index:4;backface-visibility:hidden}
+.envelope-seal{position:absolute;z-index:5;left:50%;top:56%;transform:translate(-50%,-50%);width:49px;height:49px;border-radius:50%;display:grid;place-items:center;background:#6d3d48;border:2px solid #f1dca6;color:#f1dca6;font:24px "Cormorant Garamond",serif;box-shadow:0 3px 12px #0004;transition:opacity .3s}
+.envelope-screen.opening .envelope-flap{transform:rotateX(180deg)}
+.envelope-screen.opening .envelope-letter{transform:translateY(-115px)}
+.envelope-screen.opening .envelope-seal{opacity:0}
+.open-invite{margin-top:28px;padding:14px 27px;background:linear-gradient(135deg,#e7cb8b,#b88b48);border:1px solid var(--gold2);color:#26172d;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+.envelope-hint{font-size:10px;color:#d9cbd5;letter-spacing:1px;margin-top:13px}
+@media(max-width:700px){
+ section{padding:66px 17px}.event-grid{grid-template-columns:1fr}.duo-photos{grid-template-columns:1fr 1fr}.duo-photo{height:270px}
+ .duo-caption strong{font-size:25px}.duo-divider{width:42px;height:42px}
+ .gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-item{height:155px}
+ .hero h1{font-size:58px}.hero-sub{font-size:13px}.ornament{letter-spacing:8px}
+ .contact-panel{grid-template-columns:1fr;max-width:420px}.contact-card{min-height:135px}
+ .light-string.left{left:0}.light-string.right{right:0}.light-string{width:28px}.bulb{width:8px;height:8px}
+ .timeline:before{left:10px}.timeline-item,.timeline-item:nth-child(odd),.timeline-item:nth-child(even){width:100%;margin:0;text-align:left;padding:0 0 30px 38px}
+ .timeline-item:nth-child(odd):after,.timeline-item:nth-child(even):after{left:4px;right:auto}
+ .countdown-grid{gap:6px}.time-unit{padding:12px 4px}.time-unit span{font-size:8px;letter-spacing:1px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Mobile-first refinements: keep the envelope truly centered and prevent horizontal overflow. */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+.envelope-screen{min-height:100svh;min-height:100dvh;padding:clamp(12px,4vw,24px);place-items:center;display:grid}
+.envelope-wrap{width:min(420px, calc(100vw - 32px));margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.envelope{width:100%;height:clamp(185px,56vw,245px);max-height:34svh;min-height:175px;margin:0 auto}
+.envelope-kicker{line-height:1.5;margin-bottom:clamp(12px,4vh,20px)}
+.open-invite{margin-top:clamp(18px,4vh,28px);max-width:100%}
+.envelope-hint{line-height:1.6;padding:0 8px}
+.hero-inner{width:min(760px,100%);min-width:0}
+.hero{min-height:100svh;min-height:100dvh;padding-left:clamp(18px,7vw,70px);padding-right:clamp(18px,7vw,70px)}
+.hero-sub{max-width: min(550px,100%)}
+.duo-frame{width:100%;max-width:850px}
+.duo-photo img{width:100%;height:100%;object-fit:cover}
+.detail-panel,.countdown-box{width:100%;max-width:100%}
+.action-link{max-width:100%;white-space:normal}
+@media(max-width:480px){
+  .envelope-wrap{width:calc(100vw - 36px)}
+  .envelope{height:clamp(175px,55vw,215px);max-height:31svh}
+  .envelope-letter .script{font-size:clamp(27px,8vw,36px)}
+  .envelope-seal{width:43px;height:43px}
+  .hero{padding-top:74px;padding-bottom:48px}
+  .hero h1{font-size:clamp(43px,13vw,58px);line-height:.98}
+  .eyebrow{font-size:9px;letter-spacing:2.2px}
+  .hero-sub{font-size:12px;line-height:1.75}
+  .light-string{width:18px;opacity:.72}
+  .light-string.left{left:1px}.light-string.right{right:1px}
+  .bulb{width:7px;height:7px}
+  #dateReveal{padding:19px 13px;margin-top:22px;width:100%}
+  .music-btn,.reveal-btn{max-width:100%;padding:13px 16px;font-size:9px;letter-spacing:1px}
+  section{padding:56px 15px}
+  .section-title{font-size:clamp(34px,10vw,44px)}
+  .intro-copy{font-size:19px;line-height:1.5}
+  .duo-frame{padding:8px;margin-top:28px}
+  .duo-photos{grid-template-columns:1fr 1fr;gap:2px}
+  .duo-photo{height:clamp(190px,62vw,270px)}
+  .duo-caption{left:4px;right:4px;bottom:12px}
+  .duo-caption small{font-size:7px;letter-spacing:1px}
+  .duo-caption strong{font-size:clamp(17px,5vw,24px)}
+  .duo-divider{width:34px;height:34px;font-size:16px}
+  .duo-note{font-size:16px;line-height:1.4;padding:13px 5px 5px}
+  .event-card{padding:27px 18px;min-height:0}
+  .countdown-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .time-unit{padding:10px 2px}
+  .time-unit strong{font-size:clamp(25px,8vw,34px)}
+  .time-unit span{font-size:7px;letter-spacing:.6px}
+  .timeline-item,.timeline-item:nth-child(odd),.timeline-item:nth-child(even){padding-left:31px}
+  .detail-panel{padding:27px 13px}
+  .detail-row strong{font-size:23px;overflow-wrap:anywhere}
+  .gallery-grid{gap:8px}
+  .gallery-item{height:clamp(120px,40vw,155px)}
+  .contact-panel{gap:12px}
+  .contact-card{padding:20px 12px}
+  .closing p{font-size:19px;line-height:1.5}
+}
+@media(max-height:620px) and (max-width:700px){
+  .envelope-screen{overflow-y:auto;align-items:center}
+  .envelope-kicker{margin-bottom:10px}
+  .envelope{height:170px;min-height:150px;max-height:29svh}
+  .open-invite{margin-top:14px}
+}
+
+</style>
+</head>
+<body>
+<!-- Final merged version: original royal invitation sections + envelope, lights, combined photo frame, countdown, timeline and separate contact section. -->
+<div id="scrollProgress"></div><div id="confetti"></div>
+<audio id="backgroundMusic" src="royal-theme.mp3" loop preload="auto"></audio>
+
+<!-- First-open envelope -->
+<div class="envelope-screen" id="envelopeScreen">
+  <div class="envelope-wrap">
+    <div class="envelope-kicker">A special invitation for you</div>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open invitation envelope" onclick="openEnvelope()">
+      <div class="envelope-back"></div>
+      <div class="envelope-letter"><div class="script">You are invited</div><small>A day of love & blessings</small></div>
+      <div class="envelope-front"></div><div class="envelope-flap"></div><div class="envelope-seal">✦</div>
+    </div>
+    <button class="open-invite" id="openInvite" onclick="openEnvelope()">Open Invitation</button>
+    <div class="envelope-hint">A little surprise is waiting inside</div>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="light-string left" aria-hidden="true">
+    <i class="bulb" style="--top:105px;--speed:1.8s;--delay:.1s"></i><i class="bulb" style="--top:175px;--speed:2.2s;--delay:.5s"></i><i class="bulb" style="--top:250px;--speed:1.6s;--delay:.8s"></i><i class="bulb" style="--top:325px;--speed:2s;--delay:.2s"></i><i class="bulb" style="--top:400px;--speed:1.7s;--delay:1s"></i><i class="bulb" style="--top:475px;--speed:2.3s;--delay:.4s"></i><i class="bulb" style="--top:550px;--speed:1.9s;--delay:.7s"></i>
+  </div>
+  <div class="light-string right" aria-hidden="true">
+    <i class="bulb" style="--top:105px;--speed:2s;--delay:.7s"></i><i class="bulb" style="--top:175px;--speed:1.7s;--delay:.2s"></i><i class="bulb" style="--top:250px;--speed:2.3s;--delay:.4s"></i><i class="bulb" style="--top:325px;--speed:1.8s;--delay:.9s"></i><i class="bulb" style="--top:400px;--speed:2.1s;--delay:.3s"></i><i class="bulb" style="--top:475px;--speed:1.6s;--delay:.8s"></i><i class="bulb" style="--top:550px;--speed:2.2s;--delay:.1s"></i>
+  </div>
+  <div class="hero-inner">
+    <div class="ornament">✧ ❈ ✧</div>
+    <div class="eyebrow">With love, joy & heartfelt blessings</div>
+    <h1>A Day of <em>Love & Blessings</em></h1>
+    <div class="gold-line"></div>
+    <p class="hero-sub">Two beautiful celebrations, one unforgettable day. We would be delighted to have you with us for a day filled with family, smiles and cherished memories.</p>
+    <button class="reveal-btn" id="revealBtn" onclick="revealDate()">Unveil the Celebration Date</button>
+    <div class="hint">A LITTLE SURPRISE AWAITS YOU</div>
+    <div id="dateReveal">
+      <div class="date-value">23 December 2026</div>
+    </div>
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()" aria-label="Pause or resume invitation music">♫ Music On</button>
+  </div>
+</header>
+
+<section class="intro-section">
+ <div class="section-inner">
+  <!-- <div class="section-kicker reveal">A glimpse of our happiness</div> -->
+  <h2 class="section-title reveal">A Little World of Happiness</h2>
+  <p class="intro-copy reveal">Every beautiful memory begins with the people we love. Here are the smiles that make our world brighter.</p>
+  <div class="duo-frame reveal zoom-in">
+   <div class="duo-photos">
+    <div class="duo-photo"><img src="boy-photo.jpg" alt="Viraaj Singh" onerror="this.style.opacity='0'"><div class="duo-caption"><small>Our Little Star</small><strong>Viraaj Singh</strong></div></div>
+    <div class="duo-photo"><img src="girl-photo.jpg" alt="Samriddhi Singh" onerror="this.style.opacity='0'"><div class="duo-caption"><small>Our Beautiful Smile</small><strong>Samriddhi Singh</strong></div></div>
+    <div class="duo-divider">✦</div>
+   </div>
+   <div class="duo-note">Two precious moments · One beautiful family celebration</div>
+  </div>
+ </div>
+</section>
+
+<section class="events">
+ <div class="section-inner">
+  <div class="section-kicker reveal">The celebrations</div><h2 class="section-title reveal">A Day Made Extra Special</h2>
+  <p class="section-intro reveal">A beautiful family occasion made brighter with rituals, laughter and birthday wishes.</p>
+  <div class="event-grid">
+   <div class="event-card reveal from-left"><div class="event-icon">🪷</div><h3>Kuan Pujan</h3><p>A special ceremony to celebrate Viraaj.<br>Join us with your blessings and good wishes.</p></div>
+   <div class="event-card reveal from-right"><div class="event-icon">🎂</div><h3>Birthday</h3><p>A joyful birthday celebration for Samriddhi.<br>Join us for smiles, wishes and happy memories.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="countdown-section">
+ <div class="section-inner">
+  <div class="section-kicker reveal">The celebration is getting closer</div>
+  <h2 class="section-title reveal">Counting the Moments</h2>
+  <p class="section-intro reveal">We can't wait to celebrate this special day with you.</p>
+  <div class="countdown-box reveal zoom-in">
+   <div class="countdown-grid" id="mainCountdown">
+    <div class="time-unit"><strong>--</strong><span>Days</span></div><div class="time-unit"><strong>--</strong><span>Hours</span></div><div class="time-unit"><strong>--</strong><span>Minutes</span></div><div class="time-unit"><strong>--</strong><span>Seconds</span></div>
+   </div>
+   <p class="countdown-message" id="countdownMessage">Until we celebrate together · 23 December 2026</p>
+  </div>
+ </div>
+</section>
+
+<section class="timeline-section">
+ <div class="section-inner">
+  <div class="section-kicker reveal">The day's special moments</div><h2 class="section-title reveal">Celebration Timeline</h2>
+  <p class="section-intro reveal">Join us through the day as we celebrate, share wishes and enjoy dinner together.</p>
+  <div class="timeline">
+   <div class="timeline-item reveal from-left"><div class="timeline-time">03:00 PM onwards</div><h3>Kuan Pujan Ceremony</h3><p>Join us for Viraaj's special ceremony and bless him on this happy occasion.</p></div>
+   <div class="timeline-item reveal from-right"><div class="timeline-time">08:00 PM onwards</div><h3>Birthday Celebration</h3><p>Let's come together for Samriddhi's birthday, with smiles, wishes and happy memories.</p></div>
+   <div class="timeline-item reveal from-left"><div class="timeline-time">09:00 PM onwards</div><h3>Dinner</h3><p>Let's enjoy dinner together and make the evening even more memorable.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="details">
+ <div class="section-inner">
+  <div class="section-kicker reveal">Please join us</div><h2 class="section-title reveal">The Celebration Details</h2>
+  <p class="section-intro reveal">Your presence will make our happiness complete.</p>
+  <div class="detail-panel reveal zoom-in">
+   <div class="detail-row"><small>Date</small><strong>23 DECEMBER 2026</strong></div><div class="detail-divider"></div>
+   <div class="detail-row"><small>Venue</small><strong>Gadaipur Farms,<br>Govind Sadan Road,<br>Near Primary School,<br>New Delhi</strong></div><div class="detail-divider"></div>
+   <div class="detail-row"><small>Hosted with love by</small><strong>THE SINGH FAMILY</strong><span>We look forward to celebrating with you</span></div>
+   <a class="action-link" href="https://www.google.com/maps/dir/?api=1&destination=28.477085,77.156674" target="_blank" rel="noopener">Get Directions ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="gallery">
+ <div class="section-inner">
+  <div class="section-kicker reveal">Little moments, big memories</div><h2 class="section-title reveal">A Few Happy Memories</h2>
+  <p class="section-intro reveal">A collection of moments close to our hearts.</p>
+  <div class="gallery-grid">
+   <div class="gallery-item reveal zoom-in"><img src="photo-1.jpg" alt="Family memory" onerror="this.style.opacity='0'"></div>
+   <div class="gallery-item reveal zoom-in reveal-delay-1"><img src="photo-2.jpg" alt="Family memory" onerror="this.style.opacity='0'"></div>
+   <div class="gallery-item reveal zoom-in reveal-delay-2"><img src="photo-3.jpg" alt="Family memory" onerror="this.style.opacity='0'"></div>
+   <div class="gallery-item reveal zoom-in reveal-delay-3"><img src="photo-4.jpg" alt="Family memory" onerror="this.style.opacity='0'"></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact-section" id="contact">
+ <div class="section-inner">
+  <div class="section-kicker reveal">Need any help?</div><h2 class="section-title reveal">Get In Touch With Us</h2>
+  <p class="section-intro reveal">For any questions or details, feel free to call us. We'd be happy to help!</p>
+  <div class="contact-panel">
+   <a class="contact-card reveal from-left" href="tel:+919999989042"><span class="contact-icon">☎</span><span class="contact-label">Person 01</span><span class="contact-number">+91 9999989042</span><span class="contact-call">Call Now</span></a>
+   <a class="contact-card reveal zoom-in reveal-delay-1" href="tel:+917703867067"><span class="contact-icon">☎</span><span class="contact-label">Person 02</span><span class="contact-number">+91 7703867067</span><span class="contact-call">Call Now</span></a>
+   <a class="contact-card reveal from-right reveal-delay-2" href="tel:+919818778427"><span class="contact-icon">☎</span><span class="contact-label">Person 03</span><span class="contact-number">+91 9818778427</span><span class="contact-call">Call Now</span></a>
+  </div>
+  <p class="contact-help reveal">Tap any number above to open your phone dialer.</p>
+ </div>
+</section>
+
+<section class="closing">
+ <div class="section-inner"><div class="ornament reveal">✧ ❈ ✧</div><div class="section-kicker reveal">With warm regards</div><h2 class="section-title reveal">Your Presence Is Our Present</h2><p class="reveal">Come share our joy and bless our family<br>on this beautiful day of togetherness.</p><div class="script reveal">With love, the family</div></div>
+</section>
+<footer class="footer">Made with love · We can't wait to celebrate with you</footer>
+
+<script>
+const envelopeScreen=document.getElementById("envelopeScreen");
+let envelopeOpened=false;
+function openEnvelope(){
+ if(envelopeOpened)return;
+ envelopeOpened=true;
+ envelopeScreen.classList.add("opening");
+ document.getElementById("openInvite").disabled=true;
+ setTimeout(()=>envelopeScreen.classList.add("dismissed"),1150);
+}
+document.getElementById("envelope").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openEnvelope();}});
+const backgroundMusic=document.getElementById("backgroundMusic");
+const musicBtn=document.getElementById("musicBtn");
+let musicPlaying=false,fadeTimer=null;
+async function playBirthdaySong(){
+ try{
+  clearInterval(fadeTimer);backgroundMusic.volume=0;await backgroundMusic.play();musicPlaying=true;musicBtn.textContent="♫ Music On";
+  let volume=0;fadeTimer=setInterval(()=>{volume=Math.min(.55,volume+.025);backgroundMusic.volume=volume;if(volume>=.55)clearInterval(fadeTimer)},100);
+ }catch(error){musicPlaying=false;musicBtn.textContent="♫ Tap to Play Music"; musicBtn.setAttribute("aria-label","Tap to start invitation music");}
+}
+function toggleMusic(){
+ if(musicPlaying){backgroundMusic.pause();musicPlaying=false;clearInterval(fadeTimer);musicBtn.textContent="♫ Music Off";}
+ else playBirthdaySong();
+}
+function revealDate(){
+ const dateReveal=document.getElementById("dateReveal"),revealBtn=document.getElementById("revealBtn");
+ dateReveal.style.display="block";musicBtn.style.display="inline-block";revealBtn.textContent="Date Revealed";revealBtn.disabled=true;revealBtn.style.opacity=".75";confetti();playBirthdaySong();
+}
+function updateCountdown(){
+ // Countdown targets midnight at the start of 23 December 2026 in the visitor's local time.
+ const target=new Date(2026,11,23,0,0,0).getTime(),now=Date.now(),distance=target-now;
+ const main=document.getElementById("mainCountdown"),message=document.getElementById("countdownMessage");
+ if(distance<=0){
+  main.innerHTML='<div class="time-unit"><strong>🎉</strong><span>It\'s the day!</span></div>';
+  message.textContent="The special day is here! We look forward to celebrating with you.";
+  return;
+ }
+ const days=Math.floor(distance/86400000),hours=Math.floor((distance%86400000)/3600000),minutes=Math.floor((distance%3600000)/60000),seconds=Math.floor((distance%60000)/1000);
+ const values=[days,hours,minutes,seconds],labels=["Days","Hours","Minutes","Seconds"];
+ main.innerHTML=values.map((v,i)=>`<div class="time-unit"><strong>${String(v).padStart(2,"0")}</strong><span>${labels[i]}</span></div>`).join("");
+}
+updateCountdown();setInterval(updateCountdown,1000);
+
+function confetti(){
+ const wrap=document.getElementById("confetti"),colors=["#d7b56d","#f1dca6","#fff4dc","#b98762","#c58d9e"];
+ for(let i=0;i<95;i++){const p=document.createElement("i");p.className="confetti-piece";p.style.left=Math.random()*100+"%";p.style.background=colors[i%colors.length];p.style.animationDelay=Math.random()*1.2+"s";p.style.transform="rotate("+Math.random()*360+"deg)";wrap.appendChild(p);setTimeout(()=>p.remove(),5000);}
+}
+const revealObserver=new IntersectionObserver((entries,observer)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}});},{threshold:.14,rootMargin:"0px 0px -35px 0px"});
+document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
+const progressBar=document.getElementById("scrollProgress");
+function updateScrollProgress(){const scrollable=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(scrollable>0?(window.scrollY/scrollable)*100:0)+"%";}
+window.addEventListener("scroll",updateScrollProgress,{passive:true});updateScrollProgress();
+</script>
+</body>
+</html>
